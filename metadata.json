@@ -1,0 +1,6 @@
+{
+  "name": "LaminaQuote — Preventivi Lamiera 3D STEP",
+  "description": "Piattaforma web per l'analisi geometrica e la preventivazione di particolari in lamiera da file 3D STEP (.stp/.step).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
